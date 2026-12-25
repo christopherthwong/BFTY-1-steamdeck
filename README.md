@@ -1,4 +1,4 @@
-# 戰鬥妖精-太妍 0.4.31
+# 戰鬥妖精-太妍 0.4.32
 
 私人原型。最終商業版會換原創名，或者俾玩家自己命名；
 預設人格俾玩家揀，Christopher 嘅太妍係專用人格，唔賣唔分享。
@@ -41,6 +41,12 @@
   本地日誌 session／存檔活動／時長，面板顯示打緊邊隻
 - **0.4.31**：取消 lock 功能同 touch 拖移（slider 校位置已夠），
   分身純顯示唔阻輸入；README 補齊更新過程
+- **0.4.32**：HP 改行方案2——插件後端直接 tail `UE4SS.log` 抓
+  `[BattleFairy] HP=`（mod v3 唔使換，已 print 緊），處理 log 重置
+  seek 歸零、SD 卡掛載路徑（`/run/media/deck/<label>`）同
+  libraryfolders 額外 library；扣血氣泡顯示扣血量同剩餘 HP，
+  面板顯示 `log✓`／搵唔到 log 時顯示搜尋路徑數。另預留解析
+  `[BattleFairy] {"hp": ...}` JSON 行（Data Bus 傳輸日後可換）
 
 ## 安裝
 
