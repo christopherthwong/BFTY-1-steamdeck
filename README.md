@@ -1,4 +1,4 @@
-# 戰鬥妖精-太妍 0.4.32
+# 戰鬥妖精-太妍 0.4.33
 
 私人原型。最終商業版會換原創名，或者俾玩家自己命名；
 預設人格俾玩家揀，Christopher 嘅太妍係專用人格，唔賣唔分享。
@@ -73,3 +73,6 @@ cd battle-fairy-decky
 npm install --ignore-scripts
 npm run build   # 產出 dist/index.js
 ```
+
+- **0.4.32**（2026-12-25）：插件 tail UE4SS.log 抓 HP，真機驗證扣血／死亡氣泡彈出
+- **0.4.33**（2026-12-25）：加速（mod 250ms／後端 0.25s／前端 0.3s poll）＋面板即時數據窗（扣血／回血／入 game 事件流）
